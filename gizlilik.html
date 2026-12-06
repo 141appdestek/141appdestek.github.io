@@ -21,6 +21,7 @@
         <a href="./index.html">Ana Sayfa</a>
         <a href="./gizlilik.html" aria-current="page">Gizlilik &amp; KVKK</a>
         <a href="./sozlesme.html">Kullanıcı Sözleşmesi</a>
+        <a href="./cocuk-guvenligi.html">Çocuk Güvenliği</a>
         <a href="./hesap-silme.html">Hesap Silme</a>
       </nav>
     </div>
@@ -117,10 +118,11 @@
           Kişisel verileriniz kesinlikle üçüncü kişilere satılmaz veya reklam amaçlı paylaşılmaz. Uygulamanın teknik olarak çalışabilmesi için aşağıdaki altyapı sağlayıcılarından hizmet alınmaktadır:
         </p>
         <ul>
-          <li><strong>Supabase (Bulut Veritabanı, Kimlik Doğrulama ve Depolama):</strong> Veriler, şifreli bağlantılar (TLS) üzerinden Avrupa Birliği (Frankfurt / Almanya) lokasyonlu sunucularda saklanmaktadır.</li>
+          <li><strong>Supabase (Bulut Veritabanı, Kimlik Doğrulama ve Depolama):</strong> Veriler, şifreli bağlantılar (HTTPS/TLS) üzerinden Avrupa Birliği (Frankfurt / Almanya) lokasyonlu sunucularda ve veritabanı düzeyinde erişim politikaları (RLS) ile saklanmaktadır.</li>
+          <li><strong>OpenAI Moderation API (Otomatik İçerik ve Görsel Moderasyonu):</strong> Yalnızca herkese açık ve yarı-açık içerikler (gönderiler, yorumlar, hikâyeler, topluluk içerikleri ve profil fotoğrafları) çıplaklık, CSAM/CSAE ve şiddet denetimi amacıyla yayın öncesinde otomatik olarak taranır. Özel doğrudan mesajlar (DM) bu servise kesinlikle gönderilmez.</li>
           <li><strong>Expo Push Notification / Apple APNs / Google FCM:</strong> Yalnızca cihazınıza anlık bildirim iletilebilmesi için push token ve bildirim başlığı aktarılır.</li>
-          <li><strong>Cloudflare CDN ve Giphy:</strong> Statik uygulama kaynakları ve isteğe bağlı GIF arama/gösterimi için standart HTTP istekleri gerçekleşebilir.</li>
-          <li><strong>Yetkili Kamu Kurum ve Kuruluşları:</strong> Yalnızca yürürlükteki mevzuat ve usulüne uygun adli/resmi makam talepleri doğrultusunda bilgi paylaşımı yapılabilir.</li>
+          <li><strong>Cloudflare CDN ve Giphy/Tenor:</strong> Statik uygulama kaynakları ve isteğe bağlı GIF arama/gösterimi için standart HTTP istekleri gerçekleşebilir.</li>
+          <li><strong>Yetkili Kamu Kurum ve Kuruluşları:</strong> Yalnızca yürürlükteki mevzuat ve usulüne uygun adli/resmi makam talepleri (ve çocuk güvenliği ihlallerinde kolluk/BTK/NCMEC bildirimleri) doğrultusunda bilgi paylaşımı yapılabilir.</li>
         </ul>
         <p>
           Yurt dışı veri aktarımlarında KVKK'nın 9. maddesi kapsamında gerekli teknik ve idari güvenlik tedbirlerinin sağlanması esas alınmaktadır.
@@ -138,7 +140,7 @@
 
         <h2 id="yas-siniri">6. 18 Yaş Sınırı ve Çocukların Gizliliği</h2>
         <p>
-          141 yalnızca <strong>18 yaş ve üzeri</strong> üniversite öğrencilerine yöneliktir. 18 yaşından küçük kişilerin uygulamaya kayıt olması yasaktır. 18 yaş altı bir kullanıcıya ait veri işlendiğinin tespit edilmesi halinde ilgili hesap ve veriler derhal silinir.
+          141 yalnızca <strong>18 yaş ve üzeri</strong> üniversite öğrencilerine yöneliktir. 18 yaşından küçük kişilerin uygulamaya kayıt olması yasaktır. 18 yaş altı bir kullanıcıya ait veri işlendiğinin tespit edilmesi halinde ilgili hesap ve veriler derhal silinir. Çocukların Cinsel İstismarı ve Sömürüsüne (CSAE/CSAM) karşı sıfır tolerans standartlarımız için <a href="./cocuk-guvenligi.html">Çocuk Güvenliği Standartları (CSAE)</a> sayfamızı inceleyebilirsiniz.
         </p>
 
         <h2 id="web-gizlilik">7. Web Sitesi Gizliliği (Çerezsiz Yapı)</h2>
@@ -171,6 +173,7 @@
         <div class="footer-links">
           <a href="./index.html">Ana Sayfa</a>
           <a href="./sozlesme.html">Kullanıcı Sözleşmesi</a>
+          <a href="./cocuk-guvenligi.html">Çocuk Güvenliği</a>
           <a href="./hesap-silme.html">Hesap Silme</a>
           <a href="mailto:iletisim.kampus017@gmail.com">İletişim</a>
         </div>
