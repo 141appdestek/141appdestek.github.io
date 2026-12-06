@@ -87,7 +87,7 @@
               </tr>
               <tr>
                 <td><strong>Profil ve Kullanıcı İçerikleri</strong></td>
-                <td>Profil fotoğrafı, fakülte, bölüm, biyografi, paylaşılan gönderiler (anonim gönderiler dahil), yorumlar, hikâyeler, doğrudan mesajlar (DM), grup sohbetleri, yüklenen fotoğraf/video/PDF/ses notu (Telsiz) içerikleri ve şikâyet/engelleme bildirimleri.</td>
+                <td>Profil fotoğrafı, fakülte, bölüm, biyografi, paylaşılan gönderiler (anonim gönderiler dahil), yorumlar, hikâyeler, doğrudan mesajlar (DM), grup sohbetleri, topluluk canlı sesli odaları (yalnızca anlık iletim; ses kaydı tutulmaz), yüklenen fotoğraf/video/PDF/ses notu (Telsiz) içerikleri ve şikâyet/engelleme bildirimleri.</td>
               </tr>
               <tr>
                 <td><strong>Cihaz, İzin ve Bildirim Verileri</strong></td>
@@ -120,6 +120,7 @@
         <ul>
           <li><strong>Supabase (Bulut Veritabanı, Kimlik Doğrulama ve Depolama):</strong> Veriler, şifreli bağlantılar (HTTPS/TLS) üzerinden Avrupa Birliği (Frankfurt / Almanya) lokasyonlu sunucularda ve veritabanı düzeyinde erişim politikaları (RLS) ile saklanmaktadır.</li>
           <li><strong>OpenAI Moderation API (Otomatik İçerik ve Görsel Moderasyonu):</strong> Yalnızca herkese açık ve yarı-açık içerikler (gönderiler, yorumlar, hikâyeler, topluluk içerikleri ve profil fotoğrafları) çıplaklık, CSAM/CSAE ve şiddet denetimi amacıyla yayın öncesinde otomatik olarak taranır. Özel doğrudan mesajlar (DM) bu servise kesinlikle gönderilmez.</li>
+          <li><strong>LiveKit Cloud (Gerçek Zamanlı Sesli Odalar):</strong> Topluluk canlı sesli odalarında şifreli WebRTC bağlantısı üzerinden yalnızca anlık ses iletimi sağlar; sesli görüşmeler kesinlikle kaydedilmez veya arşivlenmez.</li>
           <li><strong>Expo Push Notification / Apple APNs / Google FCM:</strong> Yalnızca cihazınıza anlık bildirim iletilebilmesi için push token ve bildirim başlığı aktarılır.</li>
           <li><strong>Cloudflare CDN ve Giphy/Tenor:</strong> Statik uygulama kaynakları ve isteğe bağlı GIF arama/gösterimi için standart HTTP istekleri gerçekleşebilir.</li>
           <li><strong>Yetkili Kamu Kurum ve Kuruluşları:</strong> Yalnızca yürürlükteki mevzuat ve usulüne uygun adli/resmi makam talepleri (ve çocuk güvenliği ihlallerinde kolluk/BTK/NCMEC bildirimleri) doğrultusunda bilgi paylaşımı yapılabilir.</li>
